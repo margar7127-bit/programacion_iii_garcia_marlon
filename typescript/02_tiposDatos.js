@@ -1,0 +1,16 @@
+"use strict";
+console.log("Tipos de datos en Typescript Nativos");
+const numero = 42;
+console.log(`Número: ${numero}`);
+const texto = "Hola en typescript";
+console.log(`Texto: ${texto}`);
+const booleano = false;
+console.log(`Booleano: ${booleano}`);
+const arreglo = [1, 2, 3, 4, 5];
+console.log(`Arreglo: ${arreglo}`);
+const nombre = "Juan";
+const edad = 30;
+const sesiones = 5;
+console.log(`Nombre ${nombre}, Edad: ${edad}, Sesiones: ${sesiones}`);
+console.log("Sesiones: " + sesiones);
+console.log(`Suma de edad y sesiones: ${edad + sesiones}`);
