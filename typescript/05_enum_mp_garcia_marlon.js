@@ -1,0 +1,32 @@
+"use strict";
+console.log(`Tipos de datos en TypeScript: Enumeraciones (Enums)`);
+var CategoriaPlato;
+(function (CategoriaPlato) {
+    CategoriaPlato["Sopa"] = "Sopa";
+    CategoriaPlato["PlatoFuerte"] = "Plato fuerte";
+    CategoriaPlato["Postre"] = "Postre";
+})(CategoriaPlato || (CategoriaPlato = {}));
+const categoriaFavorita = CategoriaPlato.Sopa;
+console.log(`Categoría favorita: ${categoriaFavorita}`);
+var EstadoPedido;
+(function (EstadoPedido) {
+    EstadoPedido[EstadoPedido["Pendiente"] = 1] = "Pendiente";
+    EstadoPedido[EstadoPedido["EnPreparacion"] = 2] = "EnPreparacion";
+    EstadoPedido[EstadoPedido["Servido"] = 3] = "Servido";
+})(EstadoPedido || (EstadoPedido = {}));
+const estadoActual = EstadoPedido.EnPreparacion;
+console.log(`Estado actual del pedido: ${estadoActual}`);
+console.log("Uniones en typescript: ");
+const id1 = 123;
+console.log(`ID 1: ${id1}`);
+const id2 = "PED-123";
+console.log(`ID 2: ${id2}`);
+const resultado1 = "exitoso";
+console.log(`Resultado 1: ${resultado1}`);
+console.log("Uniones de literal types en TypeScript: ");
+const zona1 = "Salón";
+console.log(`Zona 1: ${zona1}`);
+const zona2 = "Terraza";
+console.log(`Zona 2: ${zona2}`);
+const mesaAsignada = 4;
+console.log(`Mesa asignada: ${mesaAsignada}`);

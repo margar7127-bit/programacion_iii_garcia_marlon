@@ -1,0 +1,16 @@
+"use strict";
+console.log("Tipos de datos en Typescript Nativos - Restaurante La Casona");
+const platosEnMenu = 42;
+console.log(`Platos en el menú: ${platosEnMenu}`);
+const bienvenida = "Bienvenidos a La Casona";
+console.log(`Texto: ${bienvenida}`);
+const abierto = false;
+console.log(`Restaurante abierto: ${abierto}`);
+const mesasLibres = [1, 2, 3, 4, 5];
+console.log(`Mesas libres: ${mesasLibres}`);
+const mesero = "Carlos";
+const platosFuertes = 30;
+const sopas = 5;
+console.log(`Mesero ${mesero}, Platos fuertes: ${platosFuertes}, Sopas: ${sopas}`);
+console.log("Sopas: " + sopas);
+console.log(`Total de platos servidos: ${platosFuertes + sopas}`);
